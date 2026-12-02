@@ -4,7 +4,8 @@
 &nbsp;&nbsp;&nbsp;GitHub integrates with Zenodo, a free research repository that archives GitHub releases and assigns them DOIs.
 
 ### 1. Prepare your repository
-1. Make sure your repository is **public**.  
+1. Set your repository to **public**, if it isn't already, but see caution note below.  
+  * Note: Before making your repository public, ensure it currently and never in its past history contained any sensitive materials. Once a repository is made public, its history of past files and changes will also become public. If your repo in question used to contain sensitive material, you can create a new blank repository and copy its current (non-sensitive) files into there, then archive or remove the old sensitive repository.   
 2. Ensure your `README.md` clearly describes your project and how to use it.  
 3. Include an appropriate `LICENSE` file (see [notes on licenses for public repositories](../../appendices/appendix-3-repository-structure.md#notes-on-licenses-for-public-repositories)).
 4. Double-check to ensure your repository contains no sensitive information or files that shouldn't be shared with the public.  

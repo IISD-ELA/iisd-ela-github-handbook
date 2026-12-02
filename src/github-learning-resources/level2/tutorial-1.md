@@ -18,6 +18,8 @@
 
 &nbsp;&nbsp;&nbsp;Unlike downloading a repository as a `.zip` file ([Level 1 - Tutorial 8](../level1/tutorial-8.md)), **cloning a repository using Git creates a local copy that retains its version history and connection to the remote repository on GitHub.** Your local and remote repositories don't automatically stay synchronized. You'll use Git to exchange changes between them.
 
+&nbsp;&nbsp;&nbsp;In that way, GitHub is similar but different from SharePoint or OneDrive, which our organization uses more frequently. SharePoint and OneDrive also have files on a cloud server, but those files are constantly synced automatically. For git, you need to manually sync, but this also gives you more control to establish and name versions (via commits).
+
 <kbd>
     <img src="../../media/level2-tutorial1-1.png">
 </kbd>
@@ -40,7 +42,7 @@ Most everyday Git work involves four main actions:
 3. Make local changes to the script and **commit** your changes with a message such as `Updated epilimnion calculation`.
 4. **Push** your commits to GitHub so the updated script is available online on the GitHub website.
 
-&nbsp;&nbsp;&nbsp;The next time you work on the project, you can **pull** any new changes from GitHub before continuing.
+&nbsp;&nbsp;&nbsp;The next time you work on the project, always make sure to start with a **pull**, so you are synced and have any new changes from GitHub before continuing.
 
 ### 4. How Will You Use Git?
 

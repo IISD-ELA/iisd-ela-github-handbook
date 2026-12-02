@@ -26,5 +26,7 @@ File/Folder | Purpose |
     <img src="../../media/level1-tutorial2-1.png">
 </kbd>
 
+Note that anyone who can view your repository (depending on your repository permissions settings) can also see the full history, changes that were made, commmit names, etc. So please keep this in mind when making changes, naming commits, and so on, and keep this in mind when deciding on repository permissions (those settings will be covered in a later tutorial in this level).
+
 ### 4. GitHub repository vs. local folder
 &nbsp;&nbsp;&nbsp;A regular folder on your computer stores your current files, but doesn't automatically keep a history of every change. A GitHub repository stores your project online along with its version history. You can work directly on files through the GitHub website on your browser, or download a copy (i.e., "clone" the repository) to your computer and work locally using tools such as VS Code or RStudio. We'll cover working locally in [Level 2: Version Control - Working Independently](../level-2.md).
