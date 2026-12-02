@@ -59,4 +59,4 @@
 </kbd>
 
 ---
-***Keep in mind:*** If others are actively working on the same directory, coordinate changes to avoid changes. We'll cover best practice collaborative workflows in [Level 3: Collaboration - working with others](../level-3.md).
+***Keep in mind:*** If others are actively working on the same directory, coordinate changes to avoid collisions. We'll cover best practice collaborative workflows in [Level 3: Collaboration - working with others](../level-3.md).

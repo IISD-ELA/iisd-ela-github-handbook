@@ -22,4 +22,4 @@ There are three main concepts we'll focus on throughout this level:
 6. Review and ***merge*** the pull request once the changes are ready.
 
 ## 4. Do you need to use branches and pull requests?
-&nbsp;&nbsp;&nbsp; Most of the time, no. If you're the only person working on a repository, the simpler workflows covered in [Level 2](../level-2.md) is really all you need. Even when collaborating, branches and pull requests aren't mandatory for every small change. However, they're strongly recommended when multiple people are actively developing the same project, particularly when changes need to be reviewed before being incorporated.
+&nbsp;&nbsp;&nbsp; Most of the time, no. If you're the only person working on a repository, the simpler workflows covered in [Level 2](../level-2.md) are really all you need. Even when collaborating, branches and pull requests aren't mandatory for every small change. However, they're strongly recommended when multiple people are actively developing the same project, particularly when changes need to be reviewed before being incorporated.

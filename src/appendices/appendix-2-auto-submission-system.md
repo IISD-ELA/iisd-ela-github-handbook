@@ -1,5 +1,5 @@
 # IISD-ELA GitHub Project Submission System
-&nbsp;&nbsp;&nbsp;Creating a repository on GitHub is relatively easy, even for someone who has never used GitHub before. However, ensuring that each repository follows our [organization-specific guidelines](appendix-1-repo-creation.md) -including naming conventions, documentation, folder structure, topic tags, and permissions- requires additional steps.  
+&nbsp;&nbsp;&nbsp;Creating a repository on GitHub is relatively easy, even for someone who has never used GitHub before. However, ensuring that each repository follows our [organization-specific guidelines](appendix-1-repo-creation.md) — including naming conventions, documentation, folder structure, topic tags, and permissions — requires additional steps.  
 
 &nbsp;&nbsp;&nbsp;Our automated GitHub Project Submission System was developed to handle all of these steps automatically, removing obstacles for staff who want to contribute projects but are afraid it would take too much time and effort.
 

@@ -23,6 +23,7 @@ https://github.com/IISD-ELA/your-repository-name.git
 3. Under **Start**, click **Clone Git Repository...**
 4. Enter the URL that you copied in step 1.
 5. Choose the directory where you want your repository to be stored in your computer.
+  * We strongly recommend creating a "GitHub" folder on your computer, and cloning any repositories to there. That way it's easy to find any of your local clones. e.g., `C:\Users\chay\GitHub`.
 6. Select **Open** when prompted.
 
 <kbd>
@@ -44,6 +45,7 @@ https://github.com/IISD-ELA/your-repository-name.git
 1. Open RStudio and select **File** > **New Project** > **Version Control** > **Git**.
 2. Paste your repository's HTTPS URL into **Repository URL**.
 3. Choose where to save the project and click **Create Project**.
+  * We strongly recommend creating a "GitHub" folder on your computer, and cloning any repositories to there. That way it's easy to find any of your local clones. e.g., `C:\Users\chay\GitHub`.
 4. RStudio will clone the repository and open it as a new project.
 
 <kbd>

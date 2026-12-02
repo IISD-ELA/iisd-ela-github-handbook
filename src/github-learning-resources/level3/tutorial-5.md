@@ -24,7 +24,7 @@
 3. Review the conflicting sections and choose whether to:
     * ***Accept current:*** Keep the changes from your current branch.
     * ***Accept incoming:*** Keep the changes being merged into your branch.
-    * ***Accept both:*** Keep both sets of changesm, where appropriate.
+    * ***Accept both:*** Keep both sets of changes, where appropriate.
     * ***Edit manually:*** Combine or rewrite the changes yourself.
 4. Review the resulting file and save it.
 5. Mark the conflict as resolved, stage the file, and complete the merge by committing if Git requires it.

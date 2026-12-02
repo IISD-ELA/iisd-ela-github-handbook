@@ -1,5 +1,5 @@
 # Getting Started with the IISD-ELA GitHub
-&nbsp;&nbsp;&nbsp;To make uploading your project to the IISD-ELA GitHub as easy as possible, we strongly recommend using our **automated GitHub project submission system**. The submission system is extremely straightforward and requires no prior GitHub knowledge or interaction with GitHub itself. All you need to do is drop your project files and fill out a simple form, and the system creates your GitHub repository and ensures that it follows our organizational standards.  
+&nbsp;&nbsp;&nbsp;To make uploading your project to the IISD-ELA GitHub as easy as possible, we strongly recommend using our **automated GitHub project submission system**. The submission system was built to be straightforward and it requires no prior GitHub knowledge or interaction with GitHub itself. All you need to do is copy your project files to a folder and fill out a simple form, and the system creates your GitHub repository and ensures that it follows our organizational standards.  
 
 &nbsp;&nbsp;&nbsp;This section will walk you through the submission process. For additional details about how the system works, see [Appendix 2 - The IISD-ELA GitHub Project Submission System](appendices/appendix-2-auto-submission-system.md).  
 
